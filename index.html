@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CineTop - Home</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+  <style>
+    /* ===== Estilo Global ===== */
+    body {
+      background-color: #000; /* fundo preto cinema */
+      color: #fff;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    /* Navbar */
+    .navbar {
+      background: linear-gradient(to right, #000, #111);
+      border-bottom: 2px solid #c00;
+    }
+
+    .navbar-brand {
+      color: #e50914 !important;
+      font-size: 1.5rem;
+      letter-spacing: 1px;
+    }
+
+    .nav-link {
+      color: #fff !important;
+      transition: color 0.3s;
+    }
+
+    .nav-link:hover {
+      color: #e50914 !important;
+    }
+
+    /* Banner */
+    .hero {
+      background: url("img/cine.webp") center/cover no-repeat;
+      min-height: 90vh;
+      position: relative;
+    }
+
+    .hero::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: rgba(0, 0, 0, 0.7);
+    }
+
+    .hero .container {
+      position: relative;
+      z-index: 1;
+    }
+
+    .animate-fade {
+      animation: fadeIn 2s ease-in-out;
+    }
+
+    .animate-slide {
+      animation: slideUp 1.5s ease-in-out;
+    }
+
+    .animate-scale {
+      animation: zoomIn 1.5s ease-in-out;
+    }
+
+    @keyframes fadeIn {
+      from {opacity: 0;}
+      to {opacity: 1;}
+    }
+
+    @keyframes slideUp {
+      from {transform: translateY(40px); opacity: 0;}
+      to {transform: translateY(0); opacity: 1;}
+    }
+
+    @keyframes zoomIn {
+      from {transform: scale(0.8); opacity: 0;}
+      to {transform: scale(1); opacity: 1;}
+    }
+
+    /* Cards */
+    .card {
+      background-color: #111;
+      border: 1px solid #333;
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-10px) scale(1.03);
+      box-shadow: 0 0 25px rgba(229, 9, 20, 0.7);
+    }
+
+    .card-title {
+      color: #e50914;
+      font-weight: bold;
+    }
+
+    .btn-dark {
+      background-color: #e50914;
+      border: none;
+    }
+
+    .btn-dark:hover {
+      background-color: #b00610;
+    }
+
+    /* Seção categorias */
+    h2 {
+      color: #e50914;
+      border-bottom: 2px solid #e50914;
+      display: inline-block;
+      padding-bottom: 5px;
+    }
+
+    /* Rodapé */
+    footer {
+      background: #111;
+      border-top: 2px solid #c00;
+    }
+  </style>
+</head>
+<body>
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-dark shadow">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="index.html">🎬 CineTop</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="menu">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="acao.html">Ação</a></li>
+          <li class="nav-item"><a class="nav-link" href="comedia.html">Comédia</a></li>
+          <li class="nav-item"><a class="nav-link" href="romance.html">Romance</a></li>
+          <li class="nav-item"><a class="nav-link" href="terror.html">Terror</a></li>
+          <li class="nav-item"><a class="nav-link" href="contato.html">Contato</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Banner -->
+  <header class="hero d-flex align-items-center text-center text-white">
+    <div class="container">
+      <h1 class="display-3 fw-bold animate-fade">🍿 Bem-vindo ao CineTop</h1>
+      <p class="lead animate-slide">Descubra os melhores filmes em cada categoria</p>
+      <a href="acao.html" class="btn btn-danger btn-lg mt-3 animate-scale">Explorar Agora</a>
+    </div>
+  </header>
+
+  <!-- Seções -->
+  <section class="container my-5">
+    <h2 class="text-center mb-4 fw-bold">Categorias</h2>
+    <div class="row g-4">
+      <div class="col-md-3">
+        <div class="card h-100 shadow hover-card">
+          <img src="img/acao.webp" class="card-img-top" alt="Ação">
+          <div class="card-body text-center">
+            <h5 class="card-title">Ação</h5>
+            <p class="card-text">Adrenalina, explosões e muita emoção!</p>
+            <a href="acao.html" class="btn btn-dark">Ver mais</a>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-3">
+        <div class="card h-100 shadow hover-card">
+          <img src="img/comedia1.webp" class="card-img-top" alt="Comédia">
+          <div class="card-body text-center">
+            <h5 class="card-title">Comédia</h5>
+            <p class="card-text">Risos garantidos para toda a família!</p>
+            <a href="comedia.html" class="btn btn-dark">Ver mais</a>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-3">
+        <div class="card h-100 shadow hover-card">
+          <img src="img/after.webp" class="card-img-top" alt="Romance">
+          <div class="card-body text-center">
+            <h5 class="card-title">Romance</h5>
+            <p class="card-text">Histórias de amor inesquecíveis.</p>
+            <a href="romance.html" class="btn btn-dark">Ver mais</a>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-3">
+        <div class="card h-100 shadow hover-card">
+          <img src="img/terror2.webp" class="card-img-top" alt="Terror">
+          <div class="card-body text-center">
+            <h5 class="card-title">Terror</h5>
+            <p class="card-text">Prepare-se para sentir arrepios!</p>
+            <a href="terror.html" class="btn btn-dark">Ver mais</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Rodapé -->
+  <footer class="text-white text-center p-3 mt-5">
+    <p>&copy; 2025 CineTop - Todos os direitos reservados.</p>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
